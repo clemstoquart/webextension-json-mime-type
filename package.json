@@ -8,7 +8,7 @@
     "node": ">=26"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
+    "@biomejs/biome": "2.6.9",
     "sinon": "22.1.0",
     "sinon-chrome": "3.0.1",
     "web-ext": "10.8.0"
